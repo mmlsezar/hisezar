@@ -1,0 +1,11 @@
+<h2>📋 کمپین‌های فعال</h2>
+<table>
+    <tr><th>عنوان</th><th>متن</th><th>وضعیت</th></tr>
+    {% for c in campaigns %}
+    <tr>
+        <td>{{ c.title }}</td>
+        <td>{{ c.message }}</td>
+        <td>{{ "ارسال شده" if c.sent else "در انتظار" }}</td>
+    </tr>
+    {% endfor %}
+</table>

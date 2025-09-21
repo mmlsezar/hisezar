@@ -1,0 +1,12 @@
+import random
+
+def fill_template(template, product, deadline=None):
+    if "{deadline}" in template and deadline:
+        return template.format(product=product, deadline=deadline)
+    return template.format(product=product)
+
+def apply_tone(text, tone):
+    return f"{tone['prefix']} {text} {tone['suffix']}"
+
+def random_choice(dictionary):
+    return random.choice(list(dictionary.values()))

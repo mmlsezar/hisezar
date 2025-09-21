@@ -1,0 +1,4 @@
+telethon==1.30.0
+schedule==1.2.0
+transformers==4.35.0
+torch==2.1.0
